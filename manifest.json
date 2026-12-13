@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Hide Getting Started",
+    "description": "Removes Spotify's \"Getting started\" onboarding checklist from both the Home page and the top bar.",
+    "preview": "assets/preview.png",
+    "main": "hide-getting-started.js",
+    "readme": "README.md",
+    "authors": [
+      {
+        "name": "GGouda",
+        "url": "https://github.com/GGouda"
+      }
+    ],
+    "tags": ["ui", "home", "clean", "onboarding"]
+  }
+]
